@@ -1,0 +1,229 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1DF096D6-CB47-4603-85AC-2EE7EB190E98}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>paizaテスト用</RootNamespace>
+    <AssemblyName>paizaテスト用</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AlgoritmMenu\05_Stack_Queue\BoxAndBall\BoxAndBall.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\DoublyLinkedList\Final.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\DoublyLinkedList\Step1.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\DoublyLinkedList\Step2.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\DoublyLinkedList\Step3.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\DoublyLinkedList\Step4.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\DoublyLinkedList\Step5.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\DoublyLinkedList\Step6.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\DoublyLinkedList\Step7.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\SinglyLinkedList\Final.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\SinglyLinkedList\Step2.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\SinglyLinkedList\Step3.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\SinglyLinkedList\Step4.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\SinglyLinkedList\Step5.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\SinglyLinkedList\Step6.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\SinglyLinkedList\Step7.cs" />
+    <Compile Include="AlgoritmMenu\06_ConnectedList\SinglyLinkedList\Step8.cs" />
+    <Compile Include="AlgoritmMenu\07_HashTable\Chain.cs" />
+    <Compile Include="AlgoritmMenu\07_HashTable\Final.cs" />
+    <Compile Include="AlgoritmMenu\07_HashTable\OpenAddress1.cs" />
+    <Compile Include="AlgoritmMenu\08_Tree_Node\MakeTriangle\Final.cs" />
+    <Compile Include="AlgoritmMenu\08_Tree_Node\MakeTriangle\Step2.cs" />
+    <Compile Include="AlgoritmMenu\08_Tree_Node\MakeTriangle\Step3.cs" />
+    <Compile Include="AlgoritmMenu\08_Tree_Node\MakeTriangle\Step4.cs" />
+    <Compile Include="AlgoritmMenu\08_Tree_Node\MakeTriangle\Step5.cs" />
+    <Compile Include="AlgoritmMenu\08_Tree_Node\Mount_Climb\Final.cs" />
+    <Compile Include="AlgoritmMenu\08_Tree_Node\Mount_Climb\Step1.cs" />
+    <Compile Include="AlgoritmMenu\08_Tree_Node\Mount_Climb\Step2.cs" />
+    <Compile Include="AlgoritmMenu\08_Tree_Node\Mount_Climb\Step3.cs" />
+    <Compile Include="AlgoritmMenu\08_Tree_Node\Mount_Climb\Step4.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Bounded_Subset_Sum02\Final.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Bounded_Subset_Sum02\Step1.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Bounded_Subset_Sum02\Step2.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Bounded_Subset_Sum02\Step3.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Bounded_Subset_Sum02\Step4.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Bounded_Subset_Sum02\Step5.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Bounded_Subset_Sum02\Step6.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Bounded_Subset_Sum02\Step7.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Bounded_Subset_Sum02\Step8_Important.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\NapSack5\FInal.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\NapSack5\Step1.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\NapSack5\Step2.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\NapSack5\Step3.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\NapSack5\Step4.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Quantity_Limited_Napsack\Final.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Quantity_Limited_Napsack\Step1.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Quantity_Unlimited_Napsack3\Final.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Quantity_Unlimited_Napsack3\Step1.cs" />
+    <Compile Include="AlgoritmMenu\09_NapSack\Quantity_Unlimited_Napsack3\Step2.cs" />
+    <Compile Include="AlgoritmMenu\10_Square_Root_Decomposition\Step5.cs" />
+    <Compile Include="AlgoritmMenu\10_Square_Root_Decomposition\!!Step6.cs" />
+    <Compile Include="AlgoritmMenu\10_Square_Root_Decomposition\Step7.cs" />
+    <Compile Include="AlgoritmMenu\10_Square_Root_Decomposition\Step8.cs" />
+    <Compile Include="AlgoritmMenu\10_Square_Root_Decomposition\Step9.cs" />
+    <Compile Include="AlgoritmMenu\11_Segment_Tree\Step1.cs" />
+    <Compile Include="AlgoritmMenu\11_Segment_Tree\Step2.cs" />
+    <Compile Include="AlgoritmMenu\11_Segment_Tree\Step3.cs" />
+    <Compile Include="AlgoritmMenu\11_Segment_Tree\Step5.cs" />
+    <Compile Include="AlgoritmMenu\11_Segment_Tree\Step6.cs" />
+    <Compile Include="AlgoritmMenu\11_Segment_Tree\Step7.cs" />
+    <Compile Include="AlgoritmMenu\13_One_Dimensional_Past!!!!!!!\Final_BitPatturn.cs" />
+    <Compile Include="AlgoritmMenu\13_One_Dimensional_Past!!!!!!!\Final_DP.cs" />
+    <Compile Include="AlgoritmMenu\13_One_Dimensional_Past!!!!!!!\Step1.cs" />
+    <Compile Include="AlgoritmMenu\13_One_Dimensional_Past!!!!!!!\Step2_Expand_Around_Center.cs" />
+    <Compile Include="AlgoritmMenu\13_One_Dimensional_Past!!!!!!!\Step2_Manacher.cs" />
+    <Compile Include="AlgoritmMenu\13_One_Dimensional_Past!!!!!!!\Step2_Original.cs" />
+    <Compile Include="AlgoritmMenu\13_One_Dimensional_Past!!!!!!!\Step3_Divide_Palindrome.cs" />
+    <Compile Include="AlgoritmMenu\13_One_Dimensional_Past!!!!!!!\Step4.cs" />
+    <Compile Include="AlgoritmMenu\13_One_Dimensional_Past!!!!!!!\Step5.cs" />
+    <Compile Include="AlgoritmMenu\13_One_Dimensional_Past!!!!!!!\Step6.cs" />
+    <Compile Include="AlgoritmMenu\14_Multi_Dimensional_DP\Step1.cs" />
+    <Compile Include="AlgoritmMenu\14_Multi_Dimensional_DP\Step2.cs" />
+    <Compile Include="AlgoritmMenu\UnComp_12_Game_Probability_DP\DIce\Final.cs" />
+    <Compile Include="AlgoritmMenu\UnComp_12_Game_Probability_DP\DIce\Step1.cs" />
+    <Compile Include="AlgoritmMenu\UnComp_12_Game_Probability_DP\DIce\Step2.cs" />
+    <Compile Include="AlgoritmMenu\UnComp_12_Game_Probability_DP\NG_Rectangle_Game\Final.cs" />
+    <Compile Include="AlgoritmMenu\UnComp_12_Game_Probability_DP\NG_Rectangle_Game\Step1.cs" />
+    <Compile Include="AlgoritmMenu\UnComp_12_Game_Probability_DP\NG_Rectangle_Game\Step2.cs" />
+    <Compile Include="AlgoritmMenu\UnComp_12_Game_Probability_DP\Strawberry_Battle\Final.cs" />
+    <Compile Include="AlgoritmMenu\UnComp_12_Game_Probability_DP\Strawberry_Battle\Step1.cs" />
+    <Compile Include="AlgoritmMenu\UnComp_12_Game_Probability_DP\Strawberry_Battle\Step2.cs" />
+    <Compile Include="AlgoritmMenu\UnComp_12_Game_Probability_DP\Strawberry_Battle\Step3.cs" />
+    <Compile Include="SkillCheck\A093.cs" />
+    <Compile Include="SkillCheck\B033.cs" />
+    <Compile Include="SkillCheck\Desert.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AlgoritmMenu\04_BinarySearch\LongLongArray\Cut_Futomaki.cs" />
+    <Compile Include="AlgoritmMenu\04_BinarySearch\LongLongArray\Eat_Futomaki.cs" />
+    <Compile Include="AlgoritmMenu\04_BinarySearch\LongLongArray\LongLongArray.cs" />
+    <Compile Include="AlgoritmMenu\04_BinarySearch\LongLongArray\PipeCut.cs" />
+    <Compile Include="AlgoritmMenu\04_BinarySearch\LongLongArray\SteelEfficiently.cs" />
+    <Compile Include="AlgoritmMenu\04_BinarySearch\NumberOfIntegersInRange.cs" />
+    <Compile Include="AlgoritmMenu\03_Eucidean_Algorithm\Extended Euclidean Algorithm\Extended_Euclidean_Algorithm.cs" />
+    <Compile Include="AlgoritmMenu\03_Eucidean_Algorithm\RSA Advanced\step1_decode.cs" />
+    <Compile Include="AlgoritmMenu\03_Eucidean_Algorithm\RSA Advanced\step2_decodeStrings.cs" />
+    <Compile Include="AlgoritmMenu\03_Eucidean_Algorithm\RSA Basic\Modular_Inverse.cs" />
+    <Compile Include="AlgoritmMenu\03_Eucidean_Algorithm\RSA Basic\Mod_calc.cs" />
+    <Compile Include="AlgoritmMenu\03_Eucidean_Algorithm\RSA Basic\RepeatedSquaring.cs" />
+    <Compile Include="AlgoritmMenu\03_Eucidean_Algorithm\RSA Basic\RSA_Basic_Final.cs" />
+    <Compile Include="AlgoritmMenu\03_Eucidean_Algorithm\sugoroku\DartySugoroku.cs" />
+    <Compile Include="AlgoritmMenu\03_Eucidean_Algorithm\sugoroku\Fraction.cs" />
+    <Compile Include="AlgoritmMenu\02_Prime\CommonDivisor\divisorNum.cs" />
+    <Compile Include="AlgoritmMenu\02_Prime\CommonDivisor\LeastCommonMultiple.cs" />
+    <Compile Include="AlgoritmMenu\02_Prime\CommonDivisor\MaxDivisorNum.cs" />
+    <Compile Include="AlgoritmMenu\02_Prime\CommonDivisor\PrimeFactorization.cs" />
+    <Compile Include="AlgoritmMenu\02_Prime\Precision\ChineseRemainderTheorem.cs" />
+    <Compile Include="AlgoritmMenu\02_Prime\Precision\Goldbach.cs" />
+    <Compile Include="AlgoritmMenu\02_Prime\Precision\Paiza_Precision!.cs" />
+    <Compile Include="AlgoritmMenu\02_Prime\PrimeColledge\ElatosTenes.cs" />
+    <Compile Include="AlgoritmMenu\02_Prime\PrimeColledge\FelmarTest.cs" />
+    <Compile Include="AlgoritmMenu\02_Prime\PrimeColledge\Prime_Final.cs" />
+    <Compile Include="AlgoritmMenu\01_Sort\BabbleSort.cs" />
+    <Compile Include="AlgoritmMenu\01_Sort\ChoiceSort.cs" />
+    <Compile Include="AlgoritmMenu\05_Stack_Queue\BoxAndBall\BracketsArray.cs" />
+    <Compile Include="AlgoritmMenu\05_Stack_Queue\BoxAndBall\Escalator.cs" />
+    <Compile Include="AlgoritmMenu\05_Stack_Queue\BoxAndBall\MaxRangeAdd.cs" />
+    <Compile Include="AlgoritmMenu\05_Stack_Queue\BoxAndBall\ReversePolishNotation.cs" />
+    <Compile Include="RankupMenu\Connect_1.cs" />
+    <Compile Include="RankupMenu\Connect_2.cs" />
+    <Compile Include="RankupMenu\Connect_3.cs" />
+    <Compile Include="RankupMenu\Connect_4.cs" />
+    <Compile Include="RankupMenu\Connect_5.cs" />
+    <Compile Include="RankupMenu\Connect_Final.cs" />
+    <Compile Include="AlgoritmMenu\01_Sort\InsertSort.cs" />
+    <Compile Include="RankupMenu\PaizaA_rankUp_Hebi.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RankupMenu\Power_1.cs" />
+    <Compile Include="RankupMenu\Power_2.cs" />
+    <Compile Include="RankupMenu\Power_3.cs" />
+    <Compile Include="RankupMenu\Power_Final.cs" />
+    <Compile Include="RankupMenu\RangeMulti_IMOSU.cs" />
+    <Compile Include="RankupMenu\RangeMulti_Step3.cs" />
+    <Compile Include="RankupMenu\RangeMulti_Step4_LongestAdd.cs" />
+    <Compile Include="RankupMenu\RankMulti_Final.cs" />
+    <Compile Include="RankupMenu\Reverse_Final.cs" />
+    <Compile Include="RankupMenu\Zintori_Final.cs" />
+    <Compile Include="RankupMenu\Zintori_pre.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

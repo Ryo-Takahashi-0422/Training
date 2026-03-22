@@ -1,0 +1,9 @@
+c:\users\ky11249\documents\visual studio 2015\Projects\板倒し\板倒し\bin\Debug\板倒し.exe.config
+c:\users\ky11249\documents\visual studio 2015\Projects\板倒し\板倒し\bin\Debug\板倒し.exe
+c:\users\ky11249\documents\visual studio 2015\Projects\板倒し\板倒し\bin\Debug\板倒し.pdb
+c:\users\ky11249\documents\visual studio 2015\Projects\板倒し\板倒し\obj\Debug\板倒し.csprojResolveAssemblyReference.cache
+c:\users\ky11249\documents\visual studio 2015\Projects\板倒し\板倒し\obj\Debug\板倒し.Form1.resources
+c:\users\ky11249\documents\visual studio 2015\Projects\板倒し\板倒し\obj\Debug\板倒し.Properties.Resources.resources
+c:\users\ky11249\documents\visual studio 2015\Projects\板倒し\板倒し\obj\Debug\板倒し.csproj.GenerateResource.Cache
+c:\users\ky11249\documents\visual studio 2015\Projects\板倒し\板倒し\obj\Debug\板倒し.exe
+c:\users\ky11249\documents\visual studio 2015\Projects\板倒し\板倒し\obj\Debug\板倒し.pdb
